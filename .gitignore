@@ -1,0 +1,17 @@
+# Build outputs
+backend/target/
+frontend/dist/
+
+# Local dependency directories
+frontend/node_modules/
+backend/.m2/
+
+# Local environment files
+frontend/.env
+
+# Tool-generated files
+backend/rewrite.yml
+backend/.github/java-upgrade/
+
+# OS/editor noise
+.DS_Store

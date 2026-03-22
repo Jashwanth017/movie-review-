@@ -1,13 +1,10 @@
-import { Navigate, Route, Routes } from 'react-router-dom';
-import HomePage from '../pages/HomePage.jsx';
+import { AppRoutes } from './routes/AppRoutes';
+import { AuthProvider } from './providers/AuthProvider';
 
-function App() {
+export default function App() {
   return (
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route path="*" element={<Navigate to="/" replace />} />
-    </Routes>
+    <AuthProvider>
+      <AppRoutes />
+    </AuthProvider>
   );
 }
-
-export default App;
